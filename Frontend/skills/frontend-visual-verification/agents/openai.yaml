@@ -1,0 +1,4 @@
+interface:
+  display_name: "前端视觉验收"
+  short_description: "用于按截图或 Figma 还原页面、检查桌面和移动端布局、发现溢出遮挡、键盘焦点问题及视觉回归。"
+  default_prompt: "使用 $frontend-visual-verification 处理当前项目的前端视觉验收任务，给出验证依据。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI 应用前端"
+  short_description: "用于聊天流式输出、Agent 工具事件、断线续传、文件上传和异步任务进度，尤其是切换会话串消息或停止后仍输出。"
+  default_prompt: "使用 $ai-application-frontend 处理当前项目的AI 应用前端任务，给出验证依据。"

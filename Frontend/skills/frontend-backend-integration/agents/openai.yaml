@@ -1,0 +1,4 @@
+interface:
+  display_name: "前后端联调"
+  short_description: "用于接入 Python API、排查前端连不上后端、跨域、认证、字段不匹配或请求成功但页面无数据。"
+  default_prompt: "使用 $frontend-backend-integration 处理当前项目的前后端联调任务，给出验证依据。"
