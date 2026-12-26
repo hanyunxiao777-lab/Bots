@@ -27,6 +27,6 @@
 |[pre-mortem](https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-execution/skills/pre-mortem/SKILL.md)|提前判断什么可能导致这版交付失败|有明显风险时写清后果、应对办法和负责人|
 |[architecture-decision-records](https://github.com/wshobson/agents/blob/6bd882757248cbe78282d8625b61fec169bf3045/plugins/documentation-generation/skills/architecture-decision-records/SKILL.md)|保留重要技术选择的理由与代价|用于影响多个模块或迁移成本高的决定|
 |[openapi-spec-generation](https://github.com/wshobson/agents/blob/6bd882757248cbe78282d8625b61fec169bf3045/plugins/documentation-generation/skills/openapi-spec-generation/SKILL.md)|起草和核对 HTTP 接口契约|该技能侧重 OpenAPI 3.1。沿用项目版本，流式事件另核对顺序和恢复规则|
-|[shuorenhua](file:///C:/Users/84691/.codex/skills/shuorenhua-main/skills/shuorenhua/SKILL.md)|检查已有中文稿里哪些话可以删，哪些说法太绕|只整理表达，保留原来的语气、约束、责任人和结论|
+|[shuorenhua](skills/shuorenhua/SKILL.md)|检查已有中文稿里哪些话可以删，哪些说法太绕|只整理表达，保留原来的语气、约束、责任人和结论|
 
 
