@@ -16,7 +16,12 @@
 |[product-acceptance](skills/product-acceptance/SKILL.md)|日常功能、浏览器交互和文档验收|按版本核对结果，合并缺陷，整批复验|
 |requirements-change-review|开发中改需求、验收出现争议或准备交付|对照原决定找出影响范围，核对受影响的任务与测试证据，区分待决变更、缺陷和未验证项|
 
-需求和验收分开处理，便于单独审查一份已有的需求文档。技术方案由产品经理起草，专业工程师确认各自负责的实现。产品经理负责日常验收和复验，独立测试按需交给测试工程师。
+需求和验收分开处理，便于单独审查一份已有的需求文档。技术方案由产品经理起草，专业工程师确认各自负责的实现。产品经理承担全部验收和复验，直接处理授权内的小修。
+
+## 专项验收
+
+- [webapp-testing](skills/webapp-testing/SKILL.md) 用 Playwright 实测页面、截图和查看错误。
+- [streaming-integration-testing](skills/streaming-integration-testing/SKILL.md) 检查流式事件、取消、恢复和跨会话隔离。
 
 ## 开源和本机技能
 
